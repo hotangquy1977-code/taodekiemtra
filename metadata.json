@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HỆ THỐNG TẠO ĐỀ KIỂM TRA .",
+  "description": "Ứng dụng AI phân tích ma trận và bảng đặc tả đề kiểm tra, tự động trích xuất cấu trúc và tạo bộ câu hỏi trắc nghiệm, đúng sai, trả lời ngắn theo chuẩn Bộ Giáo dục.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
